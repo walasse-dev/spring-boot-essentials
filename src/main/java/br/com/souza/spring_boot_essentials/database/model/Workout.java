@@ -34,5 +34,5 @@ public class Workout {
             joinColumns = @JoinColumn(name = "workout_id"),
             inverseJoinColumns = @JoinColumn(name = "exercise_id")
     )
-    private Set<Execise> execises = new HashSet<>();
+    private Set<Exercise> exercises = new HashSet<>();
 }
