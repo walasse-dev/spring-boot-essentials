@@ -25,6 +25,12 @@ public class ExerciseController {
         return exerciseService.findAll();
     }
 
+    @GetMapping("/grupos/{muscleGroup}")
+    @ResponseStatus(HttpStatus.OK)
+    public List<Exercise> findByMuscleGroup(@PathVariable String muscleGroup) {
+        return exerciseService.findByMuscleGroup(muscleGroup);
+    }
+
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
     public void save(@Valid @RequestBody ExerciseDto exerciseDto) {

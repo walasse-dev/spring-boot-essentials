@@ -18,6 +18,10 @@ public class ExerciseService {
         return exerciseRepository.findAll();
     }
 
+    public List<Exercise> findByMuscleGroup(String muscleGroup) {
+        return exerciseRepository.findByMuscleGroup(muscleGroup);
+    }
+
     public void save(ExerciseDto exerciseDto) {
         exerciseRepository.save(Exercise.builder()
                         .name(exerciseDto.getName())
